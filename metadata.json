@@ -1,0 +1,8 @@
+
+{
+  "name": "La Gran Fiesta | Authentic Mexican Kitchen | Demopolis, AL",
+  "description": "Experience the vibrant flavors of Mexico in the heart of Demopolis, Alabama. Authentic tacos, sizzling fajitas, and legendary margaritas.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
